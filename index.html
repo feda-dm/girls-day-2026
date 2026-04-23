@@ -3,38 +3,259 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 - Seite nicht gefunden</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      font-family: Arial, sans-serif;
-      background: #f5f5f5;
-      color: #222;
-    }
-
-    main {
-      padding: 32px;
-      text-align: center;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: 72px;
-    }
-
-    p {
-      margin: 0;
-      font-size: 18px;
-    }
-  </style>
+  <meta name="description" content="Eine moderne Website auf Deutsch über Wege zur Topwissenschaftlerin mit Karrierepfad, Vorbildern und Quiz.">
+  <title>Wie wird man Topwissenschaftlerin?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <h1>404</h1>
-    <p>Seite nicht gefunden.</p>
-  </main>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar" aria-label="Hauptnavigation">
+        <a class="brand" href="#top">Topwissenschaftlerin</a>
+        <div class="nav-links">
+          <a href="#weg">Karriereweg</a>
+          <a href="#wege">Alternativen</a>
+          <a href="#vorbilder">Vorbilder</a>
+          <a href="#quiz">Quiz</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Mutig. Neugierig. Zukunftsnah.</p>
+          <h1>Wie wird man Topwissenschaftlerin?</h1>
+          <p class="hero-text">
+            Wissenschaft ist kein geheimer Club. Sie beginnt mit Fragen, Ausprobieren und dem Mut, dranzubleiben.
+            Hier siehst du den klassischen Weg zur Uni-Professorin, spannende Alternativen und vier Frauen, die die Welt verändert haben.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#weg">Karriereweg entdecken</a>
+            <a class="button button-secondary" href="#quiz">Quiz starten</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Motivierende Fakten">
+          <div class="hero-orbit hero-orbit-one"></div>
+          <div class="hero-orbit hero-orbit-two"></div>
+          <p class="card-label">Dein Weg kann einzigartig sein</p>
+          <div class="stat-list">
+            <article>
+              <strong>1 Idee</strong>
+              <span>kann ein ganz neues Forschungsfeld starten.</span>
+            </article>
+            <article>
+              <strong>Viele Wege</strong>
+              <span>fuhren schon aus Ausbildung, Studium oder Praxis in die Wissenschaft.</span>
+            </article>
+            <article>
+              <strong>Große Wirkung</strong>
+              <span>Forschung verbessert Medizin, Klima, Technik und unser Leben.</span>
+            </article>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="section" id="weg">
+        <div class="section-heading">
+          <p class="eyebrow">Der Standardweg</p>
+          <h2>Von der Schule bis zur Uni-Professorin</h2>
+            <p>
+              Der klassische Weg ist nicht kurz, aber gut planbar. Jede Station baut auf der vorherigen auf und bringt dich tiefer in dein Fach.
+            </p>
+        </div>
+
+        <div class="timeline" aria-label="Standardweg zur Uni-Professorin">
+          <article class="timeline-step">
+            <span class="step-number">01</span>
+            <h3>Abitur</h3>
+            <p>Hier legst du die Grundlage. Besonders hilfreich sind Neugier, Ausdauer und Freude an Fragen.</p>
+          </article>
+          <article class="timeline-step">
+            <span class="step-number">02</span>
+            <h3>Bachelor</h3>
+            <p>Im Bachelor lernst du die Grundlagen deines Fachs und sammelst erste praktische Erfahrungen.</p>
+          </article>
+          <article class="timeline-step">
+            <span class="step-number">03</span>
+            <h3>Master</h3>
+            <p>Im Master arbeitest du spezialisierter, forschst oft schon selbst und vertiefst dein Wissen.</p>
+          </article>
+          <article class="timeline-step">
+            <span class="step-number">04</span>
+            <h3>Habilitation</h3>
+            <p>Dieser Schritt zeigt, dass du eigenständig und auf hohem Niveau forschen und lehren kannst.</p>
+          </article>
+          <article class="timeline-step timeline-goal">
+            <span class="step-number">05</span>
+            <h3>Uni-Professorin</h3>
+            <p>Du leitest Forschung, unterrichtest Studierende und prägst neue Ideen in deinem Fachgebiet.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="wege">
+        <div class="section-heading">
+          <p class="eyebrow">Alternative Wege</p>
+          <h2>Wissenschaft kennt nicht nur eine einzige Route</h2>
+          <p>
+            Nicht alle starten direkt auf demselben Weg. Entscheidend ist, dass du lernst, dranbleibst und deine Stärken nutzt.
+          </p>
+        </div>
+
+        <div class="path-grid">
+          <article class="path-card featured">
+            <h3>Ausbildung -> Studium -> Forschung</h3>
+            <p>
+              Manche beginnen ganz praktisch, zum Beispiel mit einer technischen oder medizinischen Ausbildung, und starten später ins Studium.
+            </p>
+          </article>
+          <article class="path-card">
+            <h3>Studium mit Praxisprojekten</h3>
+            <p>Praktika, Laborarbeit oder Mitarbeit an Projekten können früh den Einstieg in die Forschung eröffnen.</p>
+          </article>
+          <article class="path-card">
+            <h3>Quereinstieg über Technik</h3>
+            <p>Wer sich für Informatik, Daten oder Robotik begeistert, kann über technische Studiengänge in Forschungsfelder hineinwachsen.</p>
+          </article>
+          <article class="path-card">
+            <h3>Internationale Erfahrungen</h3>
+            <p>Austauschprogramme, Forschungsaufenthalte oder internationale Teams können deinen Weg stark erweitern.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="vorbilder">
+        <div class="section-heading">
+          <p class="eyebrow">Vier Vorbilder</p>
+          <h2>Wissenschaftlerinnen, die vieles möglich gemacht haben</h2>
+          <p>
+            Diese vier Frauen zeigen, dass Forschung ganz unterschiedlich aussehen kann: im Labor, am Computer oder bei der Auswertung von Weltraumbildern.
+          </p>
+        </div>
+
+        <div class="scientist-grid">
+          <article class="scientist-card">
+            <figure class="scientist-photo">
+              <img
+                class="scientist-photo-marie"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Marie_Curie.jpg"
+                alt="Portrait von Marie Curie"
+                loading="lazy">
+            </figure>
+            <span class="scientist-tag">Physik & Chemie</span>
+            <h3>Marie Curie</h3>
+            <p>Sie erforschte Radioaktivität und gewann als erste Frau einen Nobelpreis. Später erhielt sie sogar einen zweiten.</p>
+          </article>
+          <article class="scientist-card">
+            <figure class="scientist-photo">
+              <img
+                class="scientist-photo-hamilton"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Margaret_Hamilton_-_restoration.jpg"
+                alt="Margaret Hamilton neben Ausdruckstapeln der Apollo-Software"
+                loading="lazy">
+            </figure>
+            <span class="scientist-tag">Informatik & Raumfahrt</span>
+            <h3>Margaret Hamilton</h3>
+            <p>Sie leitete das Software-Team für die Apollo-Mission und zeigte, wie wichtig gute Programmierung für die Raumfahrt ist.</p>
+          </article>
+          <article class="scientist-card">
+            <figure class="scientist-photo">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Christiane_N%C3%BCsslein-Volhard_mg_4383.jpg"
+                alt="Portrait von Christiane Nüsslein-Volhard"
+                loading="lazy">
+            </figure>
+            <span class="scientist-tag">Biologie</span>
+            <h3>Christiane Nüsslein-Volhard</h3>
+            <p>Sie untersuchte, wie sich Lebewesen entwickeln, und gehört zu den bekanntesten deutschen Biologinnen.</p>
+          </article>
+          <article class="scientist-card">
+            <figure class="scientist-photo">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Katie_Bouman_answers_questions_about_the_Event_Horizon_Telescope_project.jpg"
+                alt="Katie Bouman bei einem Gespräch über das Event-Horizon-Telescope-Projekt"
+                loading="lazy">
+            </figure>
+            <span class="scientist-tag">Astronomie & Informatik</span>
+            <h3>Katie Bouman</h3>
+            <p>Sie arbeitete an Verfahren mit, die das erste Bild eines schwarzen Lochs sichtbar gemacht haben.</p>
+          </article>
+        </div>
+
+        <p class="image-note">
+          Bildquellen: Wikimedia Commons, eingebunden über frei verfügbare Dateiseiten.
+        </p>
+      </section>
+
+      <section class="section quiz-section" id="quiz">
+        <div class="section-heading">
+          <p class="eyebrow">Mini-Quiz</p>
+          <h2>Teste dein Wissen zum Weg in die Wissenschaft</h2>
+          <p>Die Fragen sind bewusst einfach gehalten. Du kannst direkt klicken und bekommst sofort Rückmeldung.</p>
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-progress" aria-hidden="true">
+            <span class="quiz-progress-bar" id="quiz-progress-bar"></span>
+          </div>
+
+          <form id="quiz-form">
+            <fieldset class="quiz-question">
+              <legend>1. Welcher Abschluss kommt im klassischen Weg nach dem Bachelor?</legend>
+              <label><input type="radio" name="q1" value="A"> Ausbildung</label>
+              <label><input type="radio" name="q1" value="B"> Master</label>
+              <label><input type="radio" name="q1" value="C"> Professur</label>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend>2. Was zeigt die Habilitation?</legend>
+              <label><input type="radio" name="q2" value="A"> Dass man eigenständig forschen und lehren kann</label>
+              <label><input type="radio" name="q2" value="B"> Dass man in der Schule gute Noten hatte</label>
+              <label><input type="radio" name="q2" value="C"> Dass man kein Studium braucht</label>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend>3. Welche Aussage stimmt?</legend>
+              <label><input type="radio" name="q3" value="A"> Es gibt nur einen Weg in die Wissenschaft</label>
+              <label><input type="radio" name="q3" value="B"> Wissenschaft ist nur etwas für Erwachsene mit Jahrzehnten Erfahrung</label>
+              <label><input type="radio" name="q3" value="C"> Auch über Ausbildung, Praxis und Quereinstieg kann man in die Wissenschaft kommen</label>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend>4. Welche Wissenschaftlerin ist besonders mit der Apollo-Mission verbunden?</legend>
+              <label><input type="radio" name="q4" value="A"> Margaret Hamilton</label>
+              <label><input type="radio" name="q4" value="B"> Marie Curie</label>
+              <label><input type="radio" name="q4" value="C"> Katie Bouman</label>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend>5. Wofür ist Katie Bouman besonders bekannt?</legend>
+              <label><input type="radio" name="q5" value="A"> Für ein neues Medikament</label>
+              <label><input type="radio" name="q5" value="B"> Für Verfahren rund um das erste Bild eines schwarzen Lochs</label>
+              <label><input type="radio" name="q5" value="C"> Für die Entdeckung von Radium</label>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend>6. Was hilft auf dem Weg in die Wissenschaft besonders?</legend>
+              <label><input type="radio" name="q6" value="A"> Nur perfekte Noten in allem</label>
+              <label><input type="radio" name="q6" value="B"> Neugier, Ausdauer und Lust aufs Fragen</label>
+              <label><input type="radio" name="q6" value="C"> Möglichst nie Fehler zu machen</label>
+            </fieldset>
+
+            <button class="button button-primary quiz-button" type="submit">Quiz auswerten</button>
+          </form>
+
+          <div class="quiz-result" id="quiz-result" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
