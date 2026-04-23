@@ -8,4 +8,4 @@ Open `index.html` in a browser.
 
 ## GitHub Pages
 
-After pushing to `main`, GitHub Actions deploys the site to GitHub Pages automatically.
+In the repository settings, enable GitHub Pages and publish from the `main` branch using the root folder (`/`).
